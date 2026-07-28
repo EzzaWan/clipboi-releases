@@ -4,7 +4,7 @@
 
 A free clipboard manager for Windows. Everything you copy is kept on your own machine, searchable and encrypted, and `Ctrl+Shift+V` brings any of it back into whatever app you're working in.
 
-This repo is the public home for ClipBoi's installers and auto-update manifests. The source went closed in v1.1.1; this is where the builds land.
+This repo is the public home for ClipBoi's installers and auto-update manifests. The app itself is closed source, so this is where the builds land.
 
 ## Install
 
@@ -14,7 +14,7 @@ This repo is the public home for ClipBoi's installers and auto-update manifests.
 
 Runs on Windows 10 and 11. Built with Tauri 2, so it's small and idles quietly in the tray.
 
-> Updating from v1.1.0 or older? Auto-update for those versions broke when the source repo went private. Install the latest version manually once and updates resume from there.
+> Updating from v1.1.0 or older? Those versions look for updates somewhere else and won't find them. Install the latest one manually, once, and updates resume from there.
 
 ## What it does
 
@@ -55,7 +55,7 @@ You don't make an account and the app collects nothing about you. LAN sync betwe
 
 ## License
 
-ClipBoi is proprietary freeware: free for personal and commercial use, source closed. The short EULA ships with the installer. Versions before v1.1.1 were released under MIT and remain MIT as published.
+ClipBoi is proprietary freeware: free for personal and commercial use, source closed. The short EULA ships with the installer.
 
 ## Support
 
