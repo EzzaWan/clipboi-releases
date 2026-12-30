@@ -8,7 +8,7 @@ This repo is the public home for ClipBoi's installers and auto-update manifests.
 
 ## Install
 
-1. Download the `.msi` from the [latest release](https://github.com/EzzaWan/clipboi-releases/releases/latest) and run it.
+1. Download the setup `.exe` from the [latest release](https://github.com/EzzaWan/clipboi-releases/releases/latest) and run it.
 2. Windows SmartScreen will warn you, because the installer isn't code-signed (certificates cost real money and ClipBoi earns none). Click **More info**, then **Run anyway**.
 3. That's the last installer you'll touch. The app checks this repo and updates itself.
 
