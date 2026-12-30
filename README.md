@@ -23,8 +23,8 @@ The core loop: copy things all day like you already do, then press `Ctrl+Shift+V
 | | |
 |---|---|
 | **history** | every copy is kept: text, links, code, colors, images. each one typed and deduplicated. |
-| **semantic search** | a local embedding model (all-MiniLM-L6-v2, ~25 MB, fully offline) lets "sweet food" find the cake recipe. opt-in. |
-| **searchable screenshots** | OCR runs on copied images in the background, so a receipt is findable by the number printed on it. |
+| **semantic search** | search by meaning, so "when do i travel" finds the clip about the train. the model (all-MiniLM-L6-v2, about 25 MB) downloads once from Hugging Face, then runs on your own machine. opt-in. |
+| **searchable screenshots** | turn on image capture and OCR in settings, and a receipt is findable by the number printed on it. Windows does the reading, on your own machine. both are off by default. |
 | **encryption at rest** | AES-256, key parked in Windows Credential Manager. the database file alone is noise. opt-in. |
 | **secret guard** | API keys, tokens and private key blocks are recognized and never recorded in the first place. on by default. |
 | **AI actions** | paste your own Anthropic or OpenAI key and clips grow summarize / translate / fix-grammar actions. your key, your bill. off by default. |
