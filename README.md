@@ -22,14 +22,14 @@ The core loop: copy things all day like you already do, then press `Ctrl+Shift+V
 
 | | |
 |---|---|
-| **history** | every copy is kept: text, links, code, colors, images. each one typed and deduplicated. |
+| **history** | what you copy is kept: text, links, code, colors, and images once you turn them on in settings. each one typed and deduplicated. |
 | **semantic search** | search by meaning, so "when do i travel" finds the clip about the train. the model (all-MiniLM-L6-v2, about 25 MB) downloads once from Hugging Face, then runs on your own machine. opt-in. |
 | **searchable screenshots** | turn on image capture and OCR in settings, and a receipt is findable by the number printed on it. Windows does the reading, on your own machine. both are off by default. |
-| **encryption at rest** | AES-256, key parked in Windows Credential Manager. the database file alone is noise. opt-in. |
+| **encryption at rest** | AES-256 for your clips, their notes, your snippets and the text out of screenshots. the key is parked in Windows Credential Manager. dates and the names of things stay readable. opt-in. |
 | **secret guard** | API keys, tokens and private key blocks are recognized and never recorded in the first place. on by default. |
 | **AI actions** | paste your own Anthropic or OpenAI key and clips grow summarize / translate / fix-grammar actions. your key, your bill. off by default. |
 | **snippets** | saved boilerplate with text expansion and variables (`{date}`, `{uuid}`, `{cursor}`...). |
-| **paste stack** | queue clips, then fire them into a form field by field with `Ctrl+Shift+Enter`. |
+| **paste stack** | queue clips, then press `Ctrl+Shift+Enter` in ClipBoi to paste the next one into the app you came from. you move to the next field yourself. |
 | **drag shelf** | an always-on-top strip you drag chips off, into any app. |
 | **sessions** | history grouped into work bursts, so tuesday's rabbit hole stays findable. |
 | **profiles & tags** | separate spaces, auto-tagging rules, and per-app routing of copies. |
@@ -45,7 +45,7 @@ Your clipboard is the most sensitive stream on your computer, and ClipBoi treats
 | feature | what leaves your machine |
 |---|---|
 | clips & history | nothing. stays on disk, encrypted if you enable it. |
-| semantic search | nothing. the model runs offline. |
+| semantic search | nothing. turning it on downloads the model from Hugging Face once, then it runs on your own machine. |
 | screenshot OCR | nothing. local, in the background. |
 | telemetry | there isn't any. |
 | update check | asks this repo for the latest version number. |
