@@ -2,7 +2,7 @@
 
 # ClipBoi
 
-A free clipboard manager for Windows. Everything you copy is kept on your own machine, searchable and encrypted, and `Ctrl+Shift+V` brings any of it back into whatever app you're working in.
+A free clipboard manager for Windows. Everything you copy is kept on your own machine, where you can search it and encrypt it, and `Ctrl+Shift+V` brings any of it back into whatever app you're working in.
 
 This repo is the public home for ClipBoi's installers and auto-update manifests. The app itself is closed source, so this is where the builds land.
 
